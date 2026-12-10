@@ -1,6 +1,11 @@
 # Even-Strand Reformulation of Markov's Theorem (FORM-21552, Problem 42)
 
-This directory contains a complete mathematical resolution, pure Lean 4 formalization, and independent Python verification of **Problem 42** from:
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
+[![unsolved-science PR #4861](https://img.shields.io/badge/unsolved--science-PR%20%234861-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4861)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+This repository contains a complete mathematical resolution, pure Lean 4 formalization, and independent Python verification of **Problem 42** from:
 
 > R. Fenn, D. P. Ilyutko, L. H. Kauffman, V. O. Manturov, *"Unsolved problems in virtual knot theory and combinatorial knot theory"*, Banach Center Publications **103** (2014), arXiv:1409.2823, Section 8.1, Problem 42.
 
