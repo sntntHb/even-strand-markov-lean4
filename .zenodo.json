@@ -1,0 +1,23 @@
+{
+  "title": "Even-Strand Reformulation of Markov's Theorem (FORM-21552, Problem 42)",
+  "description": "Standalone pure Lean 4 (v4.36.0) resolution of Problem 42 of Fenn-Ilyutko-Kauffman-Manturov (arXiv:1409.2823): complete reformulation of Markov's theorem using only even-strand braids (FORM-21552)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1409.2823",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

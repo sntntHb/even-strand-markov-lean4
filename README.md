@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
 [![unsolved-science PR #4861](https://img.shields.io/badge/unsolved--science-PR%20%234861-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4861)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Verify Lean 4](https://github.com/sntntHb/even-strand-markov-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/even-strand-markov-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete mathematical resolution, pure Lean 4 formalization, and independent Python verification of **Problem 42** from:
 
